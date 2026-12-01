@@ -19,7 +19,7 @@ Made for the smiles, not the clicks.
 
 ## What it does
 
-- 4 tinted bunnies (pink, yellow, blue, brown) hopping gently around an 8-bit meadow, 1920×1080
+- 4 tinted bunnies (pink, yellow, blue, brown) hopping gently all over an 8-bit meadow, 1920×1080 — both axes, the whole field, drawn a little smaller when they're farther back
 - Every ~15–35 seconds a carrot drops from the sky; every bunny hops to it, and the first one there eats it
 - Sprite animation only — no video, no audio, no network
 
