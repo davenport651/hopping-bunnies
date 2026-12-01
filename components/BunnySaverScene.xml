@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="BunnySaverScene" extends="Scene">
+  <script type="text/brightscript" uri="pkg:/components/BunnySaverScene.brs" />
+  <children>
+    <Poster id="background"
+            uri="pkg:/images/background.png"
+            width="1920" height="1080"
+            loadDisplayMode="scaleToFit" />
+    <Poster id="carrot"
+            uri="pkg:/images/carrot.png"
+            width="127" height="192"
+            visible="false" />
+    <Poster id="bunny0" width="247" height="288" />
+    <Poster id="bunny1" width="247" height="288" />
+    <Poster id="bunny2" width="247" height="288" />
+    <Poster id="bunny3" width="247" height="288" />
+    <Timer id="tickTimer" repeat="true" duration="0.12" />
+  </children>
+</component>
