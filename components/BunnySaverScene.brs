@@ -70,7 +70,7 @@ sub init()
     ' landY = the standing-y a bunny would have at the carrot's spot;
     ' the carrot sprite is shorter, so its own landing translation is
     ' landY + 115 (its bottom lands at the same ground line).
-    m.carrot = { active: false, falling: false, x: 0.0, y: 0.0, landY: 560.0, ticksUntil: 150 }
+    m.carrot = { active: false, falling: false, x: 0.0, y: 0.0, landY: 560.0, ticksUntil: 250 }
     m.tick.control = "start"
 end sub
 
@@ -99,8 +99,8 @@ sub stepBunny(b as Object)
                 b.toX = b.x + clamp(tx - b.x, -300.0, 300.0)
                 b.toY = b.y + clamp(ty - b.y, -150.0, 150.0)
             else
-                b.toX = clamp(b.x + (rnd(0) - 0.5) * 600, 20, 1650)
-                b.toY = clamp(b.y + (rnd(0) - 0.5) * 280, 380, 740)
+                b.toX = clamp(b.x + (rnd(0) - 0.5) * 600, 20, 1900)
+                b.toY = clamp(b.y + (rnd(0) - 0.5) * 280, 150, 900)
             end if
         end if
         renderBunny(b, 0.0)
@@ -146,8 +146,8 @@ sub stepCarrot()
         if c.ticksUntil <= 0 then
             c.active = true
             c.falling = true
-            c.x = 120 + rnd(0) * 1550
-            c.landY = 400.0 + rnd(0) * 320.0
+            c.x = 100 + rnd(0) * 1750
+            c.landY = 200.0 + rnd(0) * 880.0
             c.y = -200.0
             m.carrotNode.visible = true
         end if
